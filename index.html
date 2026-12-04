@@ -1,0 +1,2003 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LifeCare Clinic Burewala — Liver, Diabetes &amp; General Medicine | Dr. Saeed Aslam</title>
+    <meta
+      name="description"
+      content="Official medical center website for LifeCare Clinic Burewala — Liver, Diabetes & General Medicine consultations by Dr. Saeed Aslam (MBBS, FCPS) at City Housing, Burewala, with direct WhatsApp OPD booking and Google Maps directions."
+    />
+    <meta property="og:title" content="LifeCare Clinic Burewala — Liver, Diabetes & General Medicine" />
+    <meta
+      property="og:description"
+      content="Consult Dr. Saeed Aslam (MBBS, FCPS) at House No. 8, Block A, City Housing, Burewala. Book your WhatsApp OPD token for Liver Care, Diabetes, and General Medicine."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Fonts: Plus Jakarta Sans (Display), Manrope (Body), JetBrains Mono (Tabular Data), Noto Sans Arabic (Urdu RTL) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Manrope:wght@400;500;600;700&family=Noto+Sans+Arabic:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Prevent theme/language flash before render -->
+    <script>
+      (function () {
+        try {
+          var savedTheme = localStorage.getItem('lifecare-theme');
+          if (savedTheme === 'dark') {
+            document.documentElement.classList.add('dark');
+          }
+          var savedLang = localStorage.getItem('lifecare-lang');
+          if (savedLang === 'ur') {
+            document.documentElement.lang = 'ur';
+            document.documentElement.dir = 'rtl';
+          }
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- Tailwind CSS via CDN configured for class-based Dark Mode -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              display: ['"Plus Jakarta Sans"', '"Noto Sans Arabic"', 'sans-serif'],
+              sans: ['"Manrope"', '"Noto Sans Arabic"', 'sans-serif'],
+              mono: ['"JetBrains Mono"', 'monospace'],
+            },
+            colors: {
+              clinical: {
+                blue: '#1D4ED8',
+                blueDark: '#1E40AF',
+                teal: '#0D9488',
+                navy: '#0F172A',
+                crimson: '#DC2626',
+              },
+            },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      /* Base typography & accessibility focus ring rules */
+      body {
+        font-family: 'Manrope', 'Noto Sans Arabic', system-ui, -apple-system, sans-serif;
+        -webkit-font-smoothing: antialiased;
+        text-rendering: optimizeLegibility;
+      }
+
+      h1,
+      h2,
+      h3,
+      .font-display {
+        font-family: 'Plus Jakarta Sans', 'Noto Sans Arabic', system-ui, sans-serif;
+      }
+
+      .headline-balance {
+        text-wrap: balance;
+      }
+
+      .tabular-nums {
+        font-variant-numeric: tabular-nums;
+      }
+
+      /* Respect reduced motion preferences */
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          animation-duration: 0.01ms !important;
+          animation-iteration-count: 1 !important;
+          transition-duration: 0.01ms !important;
+          scroll-behavior: auto !important;
+        }
+      }
+
+      /* Smooth accordion transition via grid-template-rows */
+      .faq-content {
+        display: grid;
+        grid-template-rows: 0fr;
+        transition: grid-template-rows 180ms cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      .faq-item[data-open='true'] .faq-content {
+        grid-template-rows: 1fr;
+      }
+
+      .faq-inner {
+        overflow: hidden;
+      }
+
+      /* Subtle fallback pattern for images if asset fails */
+      .img-fallback-bg {
+        background-image: radial-gradient(circle at 20% 20%, rgba(29, 78, 216, 0.08), transparent 55%),
+          radial-gradient(circle at 80% 80%, rgba(13, 148, 136, 0.08), transparent 55%);
+      }
+    </style>
+
+    <!-- Structured Data (Schema.org MedicalClinic) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "MedicalClinic",
+        "name": "LifeCare Clinic Burewala",
+        "url": "https://maps.app.goo.gl/oFpaDuf7QgQVvLiX8",
+        "telephone": "+923221111666",
+        "email": "contact@lifecareclinic.site",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "House No. 8, Block A, A-One City Housing Society",
+          "addressLocality": "Burewala",
+          "addressRegion": "Punjab",
+          "addressCountry": "PK"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.1748577,
+          "longitude": 72.6799617
+        },
+        "openingHoursSpecification": [
+          { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Saturday"], "opens": "09:00", "closes": "15:00" },
+          { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "15:00", "closes": "17:00" }
+        ]
+      }
+    </script>
+  </head>
+
+  <body class="bg-white text-slate-900 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-200">
+    <!-- ===================================================================
+         1. TOP HELPLINE STRIP (Non-sticky to preserve mobile viewport space)
+         =================================================================== -->
+    <div class="bg-slate-900 text-slate-200 dark:bg-slate-900 dark:border-b dark:border-slate-800 text-xs">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex flex-wrap items-center gap-x-4 gap-y-1">
+          <a
+            href="tel:+923221111666"
+            class="inline-flex items-center gap-1.5 font-medium text-white hover:text-blue-300 transition-colors whitespace-nowrap"
+          >
+            <span class="text-red-400 font-semibold" data-i18n="top_helpline_label">OPD &amp; Urgent Helpline:</span>
+            <span class="font-mono tabular-nums">0322 1111666</span>
+          </a>
+          <span class="hidden sm:inline text-slate-500" aria-hidden="true">·</span>
+          <span class="hidden sm:inline text-slate-300" data-i18n="top_hours">
+            Mon–Thu &amp; Sat: 9:00 AM – 3:00 PM · Fri: 3:00 PM – 5:00 PM
+          </span>
+          <span class="hidden lg:inline text-slate-500" aria-hidden="true">·</span>
+          <a
+            href="https://wa.me/923221111666?text=Assalam-o-Alaikum%2C%20I%20would%20like%20to%20book%20an%20OPD%20appointment%20at%20LifeCare%20Clinic%20Burewala."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="hidden md:inline-flex items-center gap-1.5 text-teal-300 hover:text-teal-200 font-medium transition-colors whitespace-nowrap"
+            data-i18n="top_whatsapp"
+          >
+            WhatsApp OPD Desk
+          </a>
+        </div>
+
+        <!-- Language Switcher (English / اردو) & Dark/Light Mode Switch -->
+        <div class="flex items-center gap-3 shrink-0">
+          <div
+            class="inline-flex items-center rounded-md border border-slate-700 bg-slate-800/80 p-0.5"
+            role="group"
+            aria-label="Language selector"
+          >
+            <button
+              type="button"
+              id="lang-en-btn"
+              onclick="setLanguage('en')"
+              class="px-2.5 py-1 text-xs font-semibold rounded transition-colors whitespace-nowrap bg-white text-slate-900"
+            >
+              EN
+            </button>
+            <button
+              type="button"
+              id="lang-ur-btn"
+              onclick="setLanguage('ur')"
+              class="px-2.5 py-1 text-xs font-semibold rounded transition-colors whitespace-nowrap text-slate-300 hover:text-white"
+            >
+              اردو
+            </button>
+          </div>
+
+          <button
+            type="button"
+            id="theme-toggle-btn"
+            onclick="toggleTheme()"
+            aria-label="Toggle dark mode"
+            class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md border border-slate-700 bg-slate-800/80 text-slate-200 hover:text-white hover:border-slate-500 transition-colors whitespace-nowrap"
+          >
+            <svg id="theme-icon-sun" class="w-3.5 h-3.5 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386l-1.591 1.591M21 12h-2.25m-.386 6.364l-1.591-1.591M12 18.75V21m-4.773-4.227l-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0z" />
+            </svg>
+            <svg id="theme-icon-moon" class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z" />
+            </svg>
+            <span id="theme-label" data-i18n="theme_dark">Dark</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================================================================
+         2. STICKY 3-ZONE NAVIGATION HEADER
+         =================================================================== -->
+    <header class="sticky top-0 z-40 bg-white/95 dark:bg-slate-950/95 backdrop-blur border-b border-slate-200 dark:border-slate-800">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-8">
+        <!-- Zone 1: Clean single-line brand wordmark -->
+        <a
+          href="#home"
+          class="font-display text-lg sm:text-xl font-bold tracking-tight text-slate-900 dark:text-white whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 rounded"
+          data-i18n="brand_name"
+        >
+          LifeCare Clinic
+        </a>
+
+        <!-- Zone 2: Concise single-line navigation links -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-600 dark:text-slate-300" aria-label="Primary navigation">
+          <a
+            href="#departments"
+            class="hover:text-blue-700 dark:hover:text-blue-400 hover:underline underline-offset-4 transition-colors whitespace-nowrap shrink-0"
+            data-i18n="nav_departments"
+          >
+            Departments
+          </a>
+          <a
+            href="#specialist"
+            class="hover:text-blue-700 dark:hover:text-blue-400 hover:underline underline-offset-4 transition-colors whitespace-nowrap shrink-0"
+            data-i18n="nav_specialist"
+          >
+            Specialist
+          </a>
+          <a
+            href="#diagnostics"
+            class="hover:text-blue-700 dark:hover:text-blue-400 hover:underline underline-offset-4 transition-colors whitespace-nowrap shrink-0"
+            data-i18n="nav_diagnostics"
+          >
+            Diagnostics
+          </a>
+          <a
+            href="#reviews"
+            class="hover:text-blue-700 dark:hover:text-blue-400 hover:underline underline-offset-4 transition-colors whitespace-nowrap shrink-0"
+            data-i18n="nav_reviews"
+          >
+            Reviews
+          </a>
+          <a
+            href="#location"
+            class="hover:text-blue-700 dark:hover:text-blue-400 hover:underline underline-offset-4 transition-colors whitespace-nowrap shrink-0"
+            data-i18n="nav_location"
+          >
+            Location
+          </a>
+        </nav>
+
+        <!-- Zone 3: Single primary CTA (+ mobile menu trigger) -->
+        <div class="flex items-center gap-3 shrink-0">
+          <a
+            href="#book-opd"
+            class="inline-flex items-center justify-center px-4 py-2.5 text-sm font-semibold text-white bg-blue-700 hover:bg-blue-800 dark:bg-blue-600 dark:hover:bg-blue-500 rounded-lg transition-colors whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-slate-950"
+            data-i18n="nav_book_opd"
+          >
+            Book OPD
+          </a>
+
+          <button
+            type="button"
+            id="mobile-menu-btn"
+            onclick="toggleMobileMenu()"
+            aria-expanded="false"
+            aria-controls="mobile-nav-panel"
+            aria-label="Toggle navigation menu"
+            class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-lg border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-900 transition-colors"
+          >
+            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Panel -->
+      <div
+        id="mobile-nav-panel"
+        class="hidden lg:hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 px-4 py-4 space-y-2"
+      >
+        <a
+          href="#departments"
+          onclick="closeMobileMenu()"
+          class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-900"
+          data-i18n="nav_departments"
+        >
+          Departments
+        </a>
+        <a
+          href="#specialist"
+          onclick="closeMobileMenu()"
+          class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-900"
+          data-i18n="nav_specialist"
+        >
+          Specialist
+        </a>
+        <a
+          href="#diagnostics"
+          onclick="closeMobileMenu()"
+          class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-900"
+          data-i18n="nav_diagnostics"
+        >
+          Diagnostics
+        </a>
+        <a
+          href="#reviews"
+          onclick="closeMobileMenu()"
+          class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-900"
+          data-i18n="nav_reviews"
+        >
+          Reviews
+        </a>
+        <a
+          href="#location"
+          onclick="closeMobileMenu()"
+          class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-900"
+          data-i18n="nav_location"
+        >
+          Location
+        </a>
+      </div>
+    </header>
+
+    <main id="home">
+      <!-- ===================================================================
+           3. HERO SECTION (2-Column Split + Full-Width Clinical Quick-Facts)
+           =================================================================== -->
+      <section class="bg-slate-50 dark:bg-slate-900/50 border-b border-slate-200 dark:border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-12 lg:pt-14 lg:pb-16">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-stretch">
+            <!-- Left Hero Copy -->
+            <div class="lg:col-span-7 flex flex-col justify-center">
+              <p class="text-xs sm:text-sm font-medium text-blue-700 dark:text-blue-400 mb-3">
+                <span data-i18n="hero_location_line">House No. 8, Block A, City Housing · Burewala, Vehari</span>
+                <span class="mx-1.5 text-slate-400" aria-hidden="true">·</span>
+                <span data-i18n="hero_reviews_line">27 Google Reviews</span>
+              </p>
+
+              <h1
+                class="font-display font-bold tracking-tight text-slate-900 dark:text-white headline-balance max-w-2xl leading-[1.12] mb-5"
+                style="font-size: clamp(2.125rem, 3.8vw, 3.35rem)"
+                data-i18n="hero_headline"
+              >
+                Your liver. Your sugar. Clear medical care in Burewala.
+              </h1>
+
+              <p
+                class="text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed max-w-2xl mb-7"
+                data-i18n="hero_subheadline"
+              >
+                Unhurried outpatient consultations led by Dr. Saeed Aslam (MBBS, FCPS). Every LFT, ultrasound, and HbA1c report is explained in plain words, with confirmed OPD tokens so your family never waits in crowds.
+              </p>
+
+              <div class="flex flex-wrap items-center gap-3.5 mb-7">
+                <a
+                  href="#book-opd"
+                  class="inline-flex items-center justify-center px-6 py-3 text-sm sm:text-base font-semibold text-white bg-blue-700 hover:bg-blue-800 dark:bg-blue-600 dark:hover:bg-blue-500 rounded-lg transition-colors whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500"
+                  data-i18n="hero_cta_primary"
+                >
+                  Book WhatsApp OPD
+                </a>
+                <a
+                  href="#departments"
+                  class="inline-flex items-center justify-center px-6 py-3 text-sm sm:text-base font-semibold text-slate-800 dark:text-slate-100 bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 hover:border-slate-400 dark:hover:border-slate-500 rounded-lg transition-colors whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500"
+                  data-i18n="hero_cta_secondary"
+                >
+                  Explore Departments
+                </a>
+              </div>
+
+              <!-- Transparent Urgent Care / Emergency Guidance -->
+              <div class="flex items-start gap-2.5 text-xs sm:text-sm text-slate-600 dark:text-slate-400 pt-4 border-t border-slate-200 dark:border-slate-800">
+                <svg class="w-4 h-4 text-red-600 dark:text-red-400 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m9-.75a9 9 0 11-18 0 9 9 0 0118 0zm-9 3.75h.008v.008H12v-.008z" />
+                </svg>
+                <p data-i18n="hero_emergency_note">
+                  For life-threatening emergencies, visit your nearest hospital emergency room immediately. For same-day OPD guidance, call
+                  <a href="tel:+923221111666" class="font-mono font-semibold text-slate-900 dark:text-white underline underline-offset-2">0322 1111666</a>.
+                </p>
+              </div>
+            </div>
+
+            <!-- Right Hero Visual (Unique .jpg #1 — Hero priority loading) -->
+            <div class="lg:col-span-5">
+              <div class="relative h-full min-h-[280px] sm:min-h-[340px] rounded-xl overflow-hidden border border-slate-200 dark:border-slate-800 img-fallback-bg bg-slate-100 dark:bg-slate-900">
+                <img
+                  src="/src/assets/images/dept_liver_hepatology_1796396840114.jpg"
+                  alt="Diagnostic ultrasound and hepatology consultation suite at LifeCare Clinic Burewala"
+                  fetchpriority="high"
+                  loading="eager"
+                  referrerpolicy="no-referrer"
+                  onerror="this.style.display='none'"
+                  class="w-full h-full lg:h-full object-cover aspect-[16/10] lg:aspect-auto"
+                />
+                <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-950/85 via-slate-950/45 to-transparent p-5 text-white">
+                  <p class="text-xs font-medium text-teal-300 mb-1" data-i18n="hero_card_kicker">
+                    Liver, Diabetes &amp; General Physician Clinic
+                  </p>
+                  <p class="font-display text-base sm:text-lg font-semibold leading-snug" data-i18n="hero_card_title">
+                    Dr. Saeed Aslam · MBBS, FCPS · City Housing, Burewala
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Full-Width 4-Column Clinical Quick-Facts Strip -->
+          <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 rounded-xl divide-y sm:divide-y-0 sm:divide-x divide-slate-200 dark:divide-slate-800">
+            <div class="p-5">
+              <p class="text-xs font-medium text-slate-500 dark:text-slate-400 mb-1" data-i18n="kpi_fee_label">Consultation Fee</p>
+              <p class="font-display text-lg font-bold text-slate-900 dark:text-white tabular-nums">Rs. 1,500</p>
+              <p class="text-xs text-slate-600 dark:text-slate-400 mt-0.5 tabular-nums" data-i18n="kpi_fee_sub">Follow-up visits Rs. 1,000</p>
+            </div>
+            <div class="p-5">
+              <p class="text-xs font-medium text-slate-500 dark:text-slate-400 mb-1" data-i18n="kpi_hours_label">OPD Timings (Mon–Sat)</p>
+              <p class="font-display text-lg font-bold text-slate-900 dark:text-white tabular-nums">9:00 AM – 3:00 PM</p>
+              <p class="text-xs text-slate-600 dark:text-slate-400 mt-0.5 tabular-nums" data-i18n="kpi_hours_sub">Fri 3:00 PM – 5:00 PM · Sun Closed</p>
+            </div>
+            <div class="p-5">
+              <p class="text-xs font-medium text-slate-500 dark:text-slate-400 mb-1" data-i18n="kpi_phone_label">Direct Helpline &amp; WhatsApp</p>
+              <p class="font-mono text-lg font-bold text-blue-700 dark:text-blue-400 tabular-nums">
+                <a href="tel:+923221111666" class="hover:underline">0322 1111666</a>
+              </p>
+              <p class="text-xs text-slate-600 dark:text-slate-400 mt-0.5 font-mono tabular-nums">Alt: 0322 1111777</p>
+            </div>
+            <div class="p-5">
+              <p class="text-xs font-medium text-slate-500 dark:text-slate-400 mb-1" data-i18n="kpi_loc_label">Clinic Address</p>
+              <p class="font-display text-base font-bold text-slate-900 dark:text-white" data-i18n="kpi_loc_val">House 8, Block A, City Housing</p>
+              <p class="text-xs text-slate-600 dark:text-slate-400 mt-0.5" data-i18n="kpi_loc_sub">Burewala, District Vehari</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           4. MEDICAL DEPARTMENTS & CLINICAL SERVICES (8 CARDS)
+           =================================================================== -->
+      <section id="departments" class="py-16 lg:py-20 bg-white dark:bg-slate-950">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="max-w-3xl mb-12">
+            <p class="text-sm font-semibold text-teal-700 dark:text-teal-400 mb-2" data-i18n="dept_eyebrow">
+              01. Medical Departments &amp; Outpatient Clinics
+            </p>
+            <h2 class="font-display text-2xl sm:text-4xl font-bold tracking-tight text-slate-900 dark:text-white headline-balance mb-3" data-i18n="dept_title">
+              Focused specialist care for liver, sugar, and family health under one roof.
+            </h2>
+            <p class="text-slate-600 dark:text-slate-400 text-base leading-relaxed" data-i18n="dept_subtitle">
+              Select the department that matches your symptoms or reports to pre-fill your WhatsApp OPD appointment directly.
+            </p>
+          </div>
+
+          <!-- Asymmetric Featured Split + 8 Structured Clinical Cards -->
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- Card 1: Featured Liver Care -->
+            <article class="flex flex-col justify-between p-6 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900 hover:border-blue-300 dark:hover:border-blue-700 transition-colors">
+              <div>
+                <div class="w-10 h-10 rounded-lg bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-400 flex items-center justify-center mb-4">
+                  <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h3.75M9 15h3.75M9 18h3.75m3 .75H18a2.25 2.25 0 002.25-2.25V6.108c0-1.135-.845-2.098-1.976-2.192a48.424 48.424 0 00-1.123-.08m-5.801 0c-.065.21-.1.433-.1.664 0 .414.336.75.75.75h4.5a.75.75 0 00.75-.75 2.25 2.25 0 00-.1-.664m-5.8 0A2.251 2.251 0 0113.5 2.25H15c1.012 0 1.867.668 2.15 1.586m-5.8 0c-.376.023-.75.05-1.124.08C9.095 4.01 8.25 4.973 8.25 6.108V8.25m0 0H4.875c-.621 0-1.125.504-1.125 1.125v11.25c0 .621.504 1.125 1.125 1.125h9.75c.621 0 1.125-.504 1.125-1.125V9.375c0-.621-.504-1.125-1.125-1.125H8.25z" />
+                  </svg>
+                </div>
+                <p class="text-xs text-slate-500 dark:text-slate-400 mb-1.5" data-i18n="dept1_meta">Specialty Focus · Ultrasound &amp; LFTs</p>
+                <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white mb-2" data-i18n="dept1_title">
+                  Liver Care &amp; Hepatology
+                </h3>
+                <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-5" data-i18n="dept1_desc">
+                  Comprehensive evaluation for fatty liver, Hepatitis B &amp; C, abnormal liver function tests (ALT/AST), and biliary ultrasound findings.
+                </p>
+              </div>
+              <button
+                type="button"
+                onclick="selectDepartmentAndBook('Liver Care & Hepatology')"
+                class="w-full py-2.5 px-4 text-xs sm:text-sm font-semibold text-blue-700 dark:text-blue-300 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:bg-blue-700 hover:text-white hover:border-blue-700 dark:hover:bg-blue-600 dark:hover:text-white rounded-lg transition-colors whitespace-nowrap"
+                data-i18n="book_dept_btn"
+              >
+                Book OPD in This Department
+              </button>
+            </article>
+
+            <!-- Card 2: Diabetes & Sugar Clinic (Unique .jpg #2) -->
+            <article class="md:col-span-1 lg:col-span-2 flex flex-col sm:flex-row overflow-hidden rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-blue-300 dark:hover:border-blue-700 transition-colors">
+              <div class="sm:w-5/12 min-h-[200px] img-fallback-bg bg-slate-100 dark:bg-slate-800 shrink-0">
+                <img
+                  src="/src/assets/images/dept_diabetes_care_1796396839582.jpg"
+                  alt="Blood glucose meter, blood pressure cuff, and clinical chart for Diabetes and Sugar Care"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  onerror="this.style.display='none'"
+                  class="w-full h-full object-cover aspect-[4/3] sm:aspect-auto"
+                />
+              </div>
+              <div class="p-6 flex flex-col justify-between flex-1">
+                <div>
+                  <p class="text-xs text-teal-700 dark:text-teal-400 font-medium mb-1.5" data-i18n="dept2_meta">Specialty Focus · HbA1c &amp; Sugar Control</p>
+                  <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white mb-2" data-i18n="dept2_title">
+                    Diabetes &amp; Sugar Clinic
+                  </h3>
+                  <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-5" data-i18n="dept2_desc">
+                    Diagnosis, HbA1c review, oral medication &amp; insulin dosing, neuropathy prevention, and practical Pakistani meal plans to keep daily blood sugar steady.
+                  </p>
+                </div>
+                <button
+                  type="button"
+                  onclick="selectDepartmentAndBook('Diabetes & Sugar Clinic')"
+                  class="w-full py-2.5 px-4 text-xs sm:text-sm font-semibold text-white bg-blue-700 hover:bg-blue-800 dark:bg-blue-600 dark:hover:bg-blue-500 rounded-lg transition-colors whitespace-nowrap"
+                  data-i18n="book_dept_btn"
+                >
+                  Book OPD in This Department
+                </button>
+              </div>
+            </article>
+
+            <!-- Card 3: General Medicine & Internal Care -->
+            <article class="flex flex-col justify-between p-6 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900 hover:border-blue-300 dark:hover:border-blue-700 transition-colors">
+              <div>
+                <div class="w-10 h-10 rounded-lg bg-teal-50 dark:bg-teal-950/60 text-teal-700 dark:text-teal-400 flex items-center justify-center mb-4">
+                  <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
+                  </svg>
+                </div>
+                <p class="text-xs text-slate-500 dark:text-slate-400 mb-1.5" data-i18n="dept3_meta">Adult &amp; Family Medicine · Checkups</p>
+                <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white mb-2" data-i18n="dept3_title">
+                  General Medicine &amp; Internal Care
+                </h3>
+                <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-5" data-i18n="dept3_desc">
+                  Thorough physical examination for persistent weakness, stomach discomfort, respiratory symptoms, allergies, and everyday medical concerns.
+                </p>
+              </div>
+              <button
+                type="button"
+                onclick="selectDepartmentAndBook('General Medicine & Internal Care')"
+                class="w-full py-2.5 px-4 text-xs sm:text-sm font-semibold text-blue-700 dark:text-blue-300 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:bg-blue-700 hover:text-white hover:border-blue-700 dark:hover:bg-blue-600 dark:hover:text-white rounded-lg transition-colors whitespace-nowrap"
+                data-i18n="book_dept_btn"
+              >
+                Book OPD in This Department
+              </button>
+            </article>
+
+            <!-- Card 4: Fever, Infection & Same-Day Urgent OPD -->
+            <article class="flex flex-col justify-between p-6 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-blue-300 dark:hover:border-blue-700 transition-colors">
+              <div>
+                <div class="w-10 h-10 rounded-lg bg-red-50 dark:bg-red-950/60 text-red-600 dark:text-red-400 flex items-center justify-center mb-4">
+                  <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z" />
+                  </svg>
+                </div>
+                <p class="text-xs text-slate-500 dark:text-slate-400 mb-1.5" data-i18n="dept4_meta">Acute OPD · Dengue &amp; Typhoid Care</p>
+                <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white mb-2" data-i18n="dept4_title">
+                  Fever, Infection &amp; Acute Care
+                </h3>
+                <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-5" data-i18n="dept4_desc">
+                  Prompt clinical assessment for high fever, seasonal viral infections, typhoid, dengue monitoring, and chest or urinary infections.
+                </p>
+              </div>
+              <button
+                type="button"
+                onclick="selectDepartmentAndBook('Fever, Infection & Acute Care')"
+                class="w-full py-2.5 px-4 text-xs sm:text-sm font-semibold text-blue-700 dark:text-blue-300 bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:bg-blue-700 hover:text-white hover:border-blue-700 dark:hover:bg-blue-600 dark:hover:text-white rounded-lg transition-colors whitespace-nowrap"
+                data-i18n="book_dept_btn"
+              >
+                Book OPD in This Department
+              </button>
+            </article>
+
+            <!-- Card 5: Blood Pressure & Cardiac Risk Care -->
+            <article class="flex flex-col justify-between p-6 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-blue-300 dark:hover:border-blue-700 transition-colors">
+              <div>
+                <div class="w-10 h-10 rounded-lg bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-400 flex items-center justify-center mb-4">
+                  <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 13.5l4.5-4.5 4.5 4.5 6.75-6.75M20.25 6.75v4.5m0-4.5h-4.5" />
+                  </svg>
+                </div>
+                <p class="text-xs text-slate-500 dark:text-slate-400 mb-1.5" data-i18n="dept5_meta">Hypertension · Cholesterol · ECG Review</p>
+                <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white mb-2" data-i18n="dept5_title">
+                  Blood Pressure &amp; Cardiac Risk
+                </h3>
+                <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-5" data-i18n="dept5_desc">
+                  Structured blood pressure regulation, lipid panel management, and preventive cardiovascular risk assessment for adults and seniors.
+                </p>
+              </div>
+              <button
+                type="button"
+                onclick="selectDepartmentAndBook('Blood Pressure & Cardiac Risk')"
+                class="w-full py-2.5 px-4 text-xs sm:text-sm font-semibold text-blue-700 dark:text-blue-300 bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:bg-blue-700 hover:text-white hover:border-blue-700 dark:hover:bg-blue-600 dark:hover:text-white rounded-lg transition-colors whitespace-nowrap"
+                data-i18n="book_dept_btn"
+              >
+                Book OPD in This Department
+              </button>
+            </article>
+
+            <!-- Card 6: Long-Term Chronic Disease Management -->
+            <article class="flex flex-col justify-between p-6 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-blue-300 dark:hover:border-blue-700 transition-colors">
+              <div>
+                <div class="w-10 h-10 rounded-lg bg-teal-50 dark:bg-teal-950/60 text-teal-700 dark:text-teal-400 flex items-center justify-center mb-4">
+                  <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0013.803-3.7M4.031 9.865a8.25 8.25 0 0113.803-3.7l3.181 3.182m0-4.991v4.99" />
+                  </svg>
+                </div>
+                <p class="text-xs text-slate-500 dark:text-slate-400 mb-1.5" data-i18n="dept6_meta">Continuity of Care · Thyroid &amp; Kidneys</p>
+                <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white mb-2" data-i18n="dept6_title">
+                  Chronic Disease Management
+                </h3>
+                <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-5" data-i18n="dept6_desc">
+                  Consistent follow-up with one consultant physician who tracks your full medical history, thyroid profile, and kidney function over time.
+                </p>
+              </div>
+              <button
+                type="button"
+                onclick="selectDepartmentAndBook('Chronic Disease Management')"
+                class="w-full py-2.5 px-4 text-xs sm:text-sm font-semibold text-blue-700 dark:text-blue-300 bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:bg-blue-700 hover:text-white hover:border-blue-700 dark:hover:bg-blue-600 dark:hover:text-white rounded-lg transition-colors whitespace-nowrap"
+                data-i18n="book_dept_btn"
+              >
+                Book OPD in This Department
+              </button>
+            </article>
+
+            <!-- Card 7: Preventive Health Check-ups -->
+            <article class="flex flex-col justify-between p-6 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-blue-300 dark:hover:border-blue-700 transition-colors">
+              <div>
+                <div class="w-10 h-10 rounded-lg bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-400 flex items-center justify-center mb-4">
+                  <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" />
+                  </svg>
+                </div>
+                <p class="text-xs text-slate-500 dark:text-slate-400 mb-1.5" data-i18n="dept7_meta">Early Screening · Annual Wellness</p>
+                <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white mb-2" data-i18n="dept7_title">
+                  Preventive Health Check-ups
+                </h3>
+                <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-5" data-i18n="dept7_desc">
+                  Routine screenings to detect silent liver inflammation, pre-diabetes, and blood pressure changes early before complications develop.
+                </p>
+              </div>
+              <button
+                type="button"
+                onclick="selectDepartmentAndBook('Preventive Health Check-ups')"
+                class="w-full py-2.5 px-4 text-xs sm:text-sm font-semibold text-blue-700 dark:text-blue-300 bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:bg-blue-700 hover:text-white hover:border-blue-700 dark:hover:bg-blue-600 dark:hover:text-white rounded-lg transition-colors whitespace-nowrap"
+                data-i18n="book_dept_btn"
+              >
+                Book OPD in This Department
+              </button>
+            </article>
+
+            <!-- Card 8: Reports & Diagnostic Review -->
+            <article class="flex flex-col justify-between p-6 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-blue-300 dark:hover:border-blue-700 transition-colors">
+              <div>
+                <div class="w-10 h-10 rounded-lg bg-teal-50 dark:bg-teal-950/60 text-teal-700 dark:text-teal-400 flex items-center justify-center mb-4">
+                  <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m5.231 13.481L15 17.25m-4.5-15H5.625c-.621 0-1.125.504-1.125 1.125v16.5c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9zm3.75 11.625a2.625 2.625 0 11-5.25 0 2.625 2.625 0 015.25 0z" />
+                  </svg>
+                </div>
+                <p class="text-xs text-slate-500 dark:text-slate-400 mb-1.5" data-i18n="dept8_meta">CBC · LFTs · Ultrasound Interpretation</p>
+                <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white mb-2" data-i18n="dept8_title">
+                  Reports &amp; Diagnostic Review
+                </h3>
+                <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-5" data-i18n="dept8_desc">
+                  Bring your existing pathology lab reports, ECG, or imaging scans and leave with clear answers on what every value means.
+                </p>
+              </div>
+              <button
+                type="button"
+                onclick="selectDepartmentAndBook('Reports & Diagnostic Review')"
+                class="w-full py-2.5 px-4 text-xs sm:text-sm font-semibold text-blue-700 dark:text-blue-300 bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:bg-blue-700 hover:text-white hover:border-blue-700 dark:hover:bg-blue-600 dark:hover:text-white rounded-lg transition-colors whitespace-nowrap"
+                data-i18n="book_dept_btn"
+              >
+                Book OPD in This Department
+              </button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           5. LEAD CONSULTANT PHYSICIAN & TRANSPARENT FEE STRUCTURE
+           =================================================================== -->
+      <section id="specialist" class="py-16 lg:py-20 bg-slate-50 dark:bg-slate-900/50 border-y border-slate-200 dark:border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+            <!-- Left: Dr. Saeed Aslam Profile -->
+            <div class="lg:col-span-7 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl p-6 sm:p-8">
+              <div class="flex flex-col sm:flex-row sm:items-center gap-5 pb-6 border-b border-slate-200 dark:border-slate-800">
+                <div class="w-16 h-16 rounded-xl bg-blue-700 text-white font-display font-bold text-xl flex items-center justify-center shrink-0">
+                  SA
+                </div>
+                <div>
+                  <p class="text-xs font-semibold text-teal-700 dark:text-teal-400 mb-1" data-i18n="doc_eyebrow">
+                    02. Lead Consultant Physician
+                  </p>
+                  <h2 class="font-display text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white">
+                    Dr. Saeed Aslam
+                  </h2>
+                  <p class="text-sm text-slate-600 dark:text-slate-300 mt-0.5" data-i18n="doc_creds">
+                    MBBS, FCPS · Consultant Physician, Liver &amp; Diabetes Specialist
+                  </p>
+                </div>
+              </div>
+
+              <div class="pt-6 space-y-4">
+                <p class="text-slate-700 dark:text-slate-300 leading-relaxed" data-i18n="doc_bio">
+                  Dr. Saeed Aslam leads LifeCare Clinic Burewala with dedicated clinical expertise in liver diseases, diabetes management, and complex internal medicine conditions. Every consultation begins with unhurried listening, a careful physical examination, and only the diagnostic tests that are genuinely necessary.
+                </p>
+
+                <blockquote class="p-4 rounded-lg bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 text-sm sm:text-base font-medium text-slate-800 dark:text-slate-200 italic" data-i18n="doc_quote">
+                  “Good care begins with listening. Every patient deserves time, clarity, and a treatment plan they can understand.”
+                </blockquote>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2 text-sm">
+                  <div>
+                    <p class="font-semibold text-slate-900 dark:text-white mb-1" data-i18n="doc_focus1_title">Primary Clinical Focus</p>
+                    <p class="text-slate-600 dark:text-slate-400" data-i18n="doc_focus1_desc">
+                      Fatty liver, Hepatitis B &amp; C, Type 1 &amp; Type 2 diabetes, hypertension, and chronic multi-system care.
+                    </p>
+                  </div>
+                  <div>
+                    <p class="font-semibold text-slate-900 dark:text-white mb-1" data-i18n="doc_focus2_title">Bilingual Consultations</p>
+                    <p class="text-slate-600 dark:text-slate-400" data-i18n="doc_focus2_desc">
+                      Clear guidance in Urdu, Punjabi, and English so patients and elderly family members feel completely at ease.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right: Transparent Consultation Fees & Token Workflow -->
+            <div class="lg:col-span-5 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl p-6 sm:p-8">
+              <p class="text-xs font-semibold text-blue-700 dark:text-blue-400 mb-1" data-i18n="fees_eyebrow">
+                Transparent Clinic Fees · No Hidden Charges
+              </p>
+              <h3 class="font-display text-xl font-bold text-slate-900 dark:text-white mb-5" data-i18n="fees_title">
+                OPD Consultation &amp; Token Options
+              </h3>
+
+              <div class="divide-y divide-slate-200 dark:divide-slate-800">
+                <div class="py-4 first:pt-0 flex items-start justify-between gap-4">
+                  <div>
+                    <p class="font-semibold text-slate-900 dark:text-white text-sm" data-i18n="fee1_name">Priority Full Booking</p>
+                    <p class="text-xs text-slate-600 dark:text-slate-400 mt-1" data-i18n="fee1_desc">
+                      Verified first via JazzCash, Easypaisa, or Bank Transfer; called first in your selected time block.
+                    </p>
+                  </div>
+                  <span class="font-mono font-bold text-blue-700 dark:text-blue-400 text-base tabular-nums whitespace-nowrap">Rs. 1,500</span>
+                </div>
+
+                <div class="py-4 flex items-start justify-between gap-4">
+                  <div>
+                    <p class="font-semibold text-slate-900 dark:text-white text-sm" data-i18n="fee2_name">Half-Advance Slot Lock</p>
+                    <p class="text-xs text-slate-600 dark:text-slate-400 mt-1" data-i18n="fee2_desc">
+                      Secures your OPD slot in advance; pay the remaining Rs. 750 balance at the clinic reception desk.
+                    </p>
+                  </div>
+                  <span class="font-mono font-bold text-slate-900 dark:text-white text-base tabular-nums whitespace-nowrap">Rs. 750 now</span>
+                </div>
+
+                <div class="py-4 last:pb-0 flex items-start justify-between gap-4">
+                  <div>
+                    <p class="font-semibold text-slate-900 dark:text-white text-sm" data-i18n="fee3_name">Follow-Up Report Visit</p>
+                    <p class="text-xs text-slate-600 dark:text-slate-400 mt-1" data-i18n="fee3_desc">
+                      For returning patients reviewing recent LFT, HbA1c, or ultrasound reports and adjusting doses.
+                    </p>
+                  </div>
+                  <span class="font-mono font-bold text-teal-700 dark:text-teal-400 text-base tabular-nums whitespace-nowrap">Rs. 1,000</span>
+                </div>
+              </div>
+
+              <div class="mt-6 pt-5 border-t border-slate-200 dark:border-slate-800 flex flex-wrap items-center justify-between gap-3">
+                <p class="text-xs text-slate-500 dark:text-slate-400" data-i18n="fees_methods">
+                  Accepted: JazzCash · Easypaisa · Bank Transfer · Cash
+                </p>
+                <a
+                  href="#book-opd"
+                  class="text-xs font-semibold text-blue-700 dark:text-blue-400 hover:underline whitespace-nowrap"
+                  data-i18n="fees_cta"
+                >
+                  Reserve Your Token &rarr;
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           6. DIAGNOSTICS, LAB GUIDANCE & IN-HOUSE FACILITIES
+           =================================================================== -->
+      <section id="diagnostics" class="py-16 lg:py-20 bg-white dark:bg-slate-950">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="max-w-3xl mb-12">
+            <p class="text-sm font-semibold text-teal-700 dark:text-teal-400 mb-2" data-i18n="diag_eyebrow">
+              03. Diagnostics, Lab Coordination &amp; Clinic Facilities
+            </p>
+            <h2 class="font-display text-2xl sm:text-4xl font-bold tracking-tight text-slate-900 dark:text-white headline-balance mb-3" data-i18n="diag_title">
+              Evidence-based diagnostics and a calm, organized outpatient setting.
+            </h2>
+            <p class="text-slate-600 dark:text-slate-400 text-base leading-relaxed" data-i18n="diag_subtitle">
+              Only essential investigations are advised, with every pathology panel and ultrasound explained step by step.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+            <!-- Featured Lab Visual (Unique .jpg #3) -->
+            <div class="lg:col-span-5 rounded-xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 flex flex-col">
+              <div class="aspect-[4/3] img-fallback-bg bg-slate-100 dark:bg-slate-800 overflow-hidden">
+                <img
+                  src="/src/assets/images/facility_diagnostics_lab_1796396839964.jpg"
+                  alt="Computerized pathology blood chemistry analyzer and diagnostic testing review"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  onerror="this.style.display='none'"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between">
+                <div>
+                  <p class="text-xs text-teal-700 dark:text-teal-400 font-medium mb-1" data-i18n="diag_card1_meta">
+                    Targeted Pathology Guidance
+                  </p>
+                  <h3 class="font-display text-xl font-bold text-slate-900 dark:text-white mb-2" data-i18n="diag_card1_title">
+                    Pathology &amp; Blood Chemistry Evaluation
+                  </h3>
+                  <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed" data-i18n="diag_card1_desc">
+                    Focused assessment of LFTs, HbA1c, fasting glucose, CBC, lipid panels, Hepatitis B/C serology, and renal markers—avoiding unnecessary lab costs.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- 4 Structured Facility Cards -->
+            <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
+              <div class="p-6 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-900">
+                <p class="text-xs font-mono text-blue-700 dark:text-blue-400 font-semibold mb-2">01 / ULTRASOUND</p>
+                <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white mb-2" data-i18n="fac1_title">
+                  Liver &amp; Abdominal Ultrasound Review
+                </h3>
+                <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed" data-i18n="fac1_desc">
+                  Detailed correlation of hepatobiliary ultrasound findings with your blood tests to stage fatty liver or chronic liver conditions accurately.
+                </p>
+              </div>
+
+              <div class="p-6 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-900">
+                <p class="text-xs font-mono text-teal-700 dark:text-teal-400 font-semibold mb-2">02 / DIGITAL TOKEN</p>
+                <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white mb-2" data-i18n="fac2_title">
+                  Confirmed OPD Token System
+                </h3>
+                <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed" data-i18n="fac2_desc">
+                  Receive a confirmed queue token (e.g. A-03) on WhatsApp and arrive just 10 minutes before your slot—no overcrowded waiting halls.
+                </p>
+              </div>
+
+              <div class="p-6 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-900">
+                <p class="text-xs font-mono text-blue-700 dark:text-blue-400 font-semibold mb-2">03 / VITALS DESK</p>
+                <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white mb-2" data-i18n="fac3_title">
+                  Pre-Consultation Vitals &amp; Sugar Check
+                </h3>
+                <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed" data-i18n="fac3_desc">
+                  Blood pressure, random/fasting blood glucose, temperature, and oxygen saturation recorded cleanly before your consultation.
+                </p>
+              </div>
+
+              <div class="p-6 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-900">
+                <p class="text-xs font-mono text-teal-700 dark:text-teal-400 font-semibold mb-2">04 / ACCESSIBILITY</p>
+                <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white mb-2" data-i18n="fac4_title">
+                  Calm, Clean City Housing Suites
+                </h3>
+                <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed" data-i18n="fac4_desc">
+                  Bright, peaceful reception and private consultation rooms at House No. 8, Block A, City Housing, easy to access for elderly patients.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           7. INTERACTIVE WHATSAPP OPD APPOINTMENT BOOKING FORM
+           =================================================================== -->
+      <section id="book-opd" class="py-16 lg:py-20 bg-slate-50 dark:bg-slate-900/50 border-y border-slate-200 dark:border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+            <!-- Left Instructions & Sample Token -->
+            <div class="lg:col-span-5">
+              <p class="text-sm font-semibold text-blue-700 dark:text-blue-400 mb-2" data-i18n="book_eyebrow">
+                04. WhatsApp OPD Appointment Desk
+              </p>
+              <h2 class="font-display text-2xl sm:text-4xl font-bold tracking-tight text-slate-900 dark:text-white headline-balance mb-4" data-i18n="book_title">
+                Book your OPD token in under a minute.
+              </h2>
+              <p class="text-slate-600 dark:text-slate-300 text-base leading-relaxed mb-6" data-i18n="book_subtitle">
+                Fill in the patient details and preferred OPD window. Submitting generates your instant OPD Token Summary and opens our WhatsApp Reception Desk with everything pre-filled.
+              </p>
+
+              <!-- 4-step booking flow -->
+              <ol class="space-y-3 text-sm text-slate-700 dark:text-slate-300 mb-8">
+                <li class="flex items-start gap-3">
+                  <span class="font-mono text-xs font-bold text-blue-700 dark:text-blue-400 bg-blue-50 dark:bg-blue-950/60 border border-blue-200 dark:border-blue-800 rounded px-2 py-0.5 shrink-0">01</span>
+                  <span data-i18n="step1">Choose department, visit type, and preferred Mon–Sat OPD slot.</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="font-mono text-xs font-bold text-blue-700 dark:text-blue-400 bg-blue-50 dark:bg-blue-950/60 border border-blue-200 dark:border-blue-800 rounded px-2 py-0.5 shrink-0">02</span>
+                  <span data-i18n="step2">Send the pre-filled booking message directly to 0322 1111666 on WhatsApp.</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="font-mono text-xs font-bold text-blue-700 dark:text-blue-400 bg-blue-50 dark:bg-blue-950/60 border border-blue-200 dark:border-blue-800 rounded px-2 py-0.5 shrink-0">03</span>
+                  <span data-i18n="step3">Confirm via JazzCash, Easypaisa, or pay at the clinic reception desk.</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="font-mono text-xs font-bold text-blue-700 dark:text-blue-400 bg-blue-50 dark:bg-blue-950/60 border border-blue-200 dark:border-blue-800 rounded px-2 py-0.5 shrink-0">04</span>
+                  <span data-i18n="step4">Arrive 10 minutes before your confirmed token time with any previous reports.</span>
+                </li>
+              </ol>
+
+              <!-- Live OPD Token Preview / Confirmation Box -->
+              <div
+                id="token-confirmation-card"
+                class="hidden rounded-xl border border-teal-300 dark:border-teal-700 bg-white dark:bg-slate-900 p-6"
+                role="status"
+                aria-live="polite"
+              >
+                <div class="flex items-center justify-between gap-4 pb-3 border-b border-slate-200 dark:border-slate-800">
+                  <div>
+                    <p class="text-xs font-semibold text-teal-700 dark:text-teal-400" data-i18n="token_ready_label">OPD Booking Request Ready</p>
+                    <p class="font-mono text-xl font-bold text-slate-900 dark:text-white tabular-nums" id="token-code-display">LC-BWL-104</p>
+                  </div>
+                  <span class="text-xs font-medium text-slate-500 dark:text-slate-400 font-mono" id="token-time-badge">OPD Slot</span>
+                </div>
+                <dl class="mt-4 space-y-2 text-xs sm:text-sm">
+                  <div class="flex justify-between gap-2">
+                    <dt class="text-slate-500 dark:text-slate-400" data-i18n="lbl_patient">Patient</dt>
+                    <dd class="font-semibold text-slate-900 dark:text-white text-end" id="conf-patient">—</dd>
+                  </div>
+                  <div class="flex justify-between gap-2">
+                    <dt class="text-slate-500 dark:text-slate-400" data-i18n="lbl_phone">Phone / WhatsApp</dt>
+                    <dd class="font-mono text-slate-900 dark:text-white tabular-nums text-end" id="conf-phone">—</dd>
+                  </div>
+                  <div class="flex justify-between gap-2">
+                    <dt class="text-slate-500 dark:text-slate-400" data-i18n="lbl_dept">Department</dt>
+                    <dd class="font-semibold text-slate-900 dark:text-white text-end" id="conf-dept">—</dd>
+                  </div>
+                  <div class="flex justify-between gap-2">
+                    <dt class="text-slate-500 dark:text-slate-400" data-i18n="lbl_visit">Visit Type</dt>
+                    <dd class="text-slate-900 dark:text-white text-end" id="conf-visit">—</dd>
+                  </div>
+                  <div class="flex justify-between gap-2">
+                    <dt class="text-slate-500 dark:text-slate-400" data-i18n="lbl_schedule">Preferred Slot</dt>
+                    <dd class="font-mono text-slate-900 dark:text-white tabular-nums text-end" id="conf-schedule">—</dd>
+                  </div>
+                </dl>
+
+                <div class="mt-5 flex flex-col sm:flex-row gap-2.5">
+                  <a
+                    id="whatsapp-launch-link"
+                    href="https://wa.me/923221111666"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="flex-1 inline-flex items-center justify-center px-4 py-2.5 text-sm font-semibold text-white bg-teal-700 hover:bg-teal-800 rounded-lg transition-colors whitespace-nowrap"
+                    data-i18n="send_wa_now"
+                  >
+                    Open WhatsApp Confirmation
+                  </a>
+                  <button
+                    type="button"
+                    onclick="copyBookingSummary()"
+                    id="copy-summary-btn"
+                    class="px-4 py-2.5 text-xs font-semibold text-slate-700 dark:text-slate-200 bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 rounded-lg transition-colors whitespace-nowrap"
+                  >
+                    Copy Details
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Booking Form -->
+            <div class="lg:col-span-7 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl p-6 sm:p-8">
+              <form id="opd-booking-form" novalidate class="space-y-5">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <div>
+                    <label for="patient-name" class="block text-sm font-semibold text-slate-800 dark:text-slate-200 mb-1.5" data-i18n="form_name">
+                      Patient Full Name
+                    </label>
+                    <input
+                      type="text"
+                      id="patient-name"
+                      name="patientName"
+                      required
+                      placeholder="e.g. Muhammad Tariq"
+                      class="w-full px-3.5 py-2.5 text-sm rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-600"
+                    />
+                  </div>
+
+                  <div>
+                    <label for="patient-phone" class="block text-sm font-semibold text-slate-800 dark:text-slate-200 mb-1.5" data-i18n="form_phone">
+                      Phone / WhatsApp Number
+                    </label>
+                    <input
+                      type="tel"
+                      id="patient-phone"
+                      name="patientPhone"
+                      required
+                      placeholder="03XX-XXXXXXX"
+                      class="w-full px-3.5 py-2.5 text-sm font-mono rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-600"
+                    />
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <div>
+                    <label for="department-select" class="block text-sm font-semibold text-slate-800 dark:text-slate-200 mb-1.5" data-i18n="form_dept">
+                      Select Department
+                    </label>
+                    <select
+                      id="department-select"
+                      name="department"
+                      class="w-full px-3.5 py-2.5 text-sm rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-600"
+                    >
+                      <option value="Liver Care & Hepatology">Liver Care &amp; Hepatology</option>
+                      <option value="Diabetes & Sugar Clinic">Diabetes &amp; Sugar Clinic</option>
+                      <option value="General Medicine & Internal Care">General Medicine &amp; Internal Care</option>
+                      <option value="Fever, Infection & Acute Care">Fever, Infection &amp; Acute Care</option>
+                      <option value="Blood Pressure & Cardiac Risk">Blood Pressure &amp; Cardiac Risk</option>
+                      <option value="Chronic Disease Management">Chronic Disease Management</option>
+                      <option value="Preventive Health Check-ups">Preventive Health Check-ups</option>
+                      <option value="Reports & Diagnostic Review">Reports &amp; Diagnostic Review</option>
+                    </select>
+                  </div>
+
+                  <div>
+                    <label for="visit-type" class="block text-sm font-semibold text-slate-800 dark:text-slate-200 mb-1.5" data-i18n="form_visit_type">
+                      Visit Type
+                    </label>
+                    <select
+                      id="visit-type"
+                      name="visitType"
+                      class="w-full px-3.5 py-2.5 text-sm rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-600"
+                    >
+                      <option value="OPD Consultation (Rs. 1,500)">OPD Consultation (Rs. 1,500)</option>
+                      <option value="Follow-up Visit (Rs. 1,000)">Follow-up Visit (Rs. 1,000)</option>
+                      <option value="Lab Report & LFT Review">Lab Report &amp; LFT Review</option>
+                      <option value="Ultrasound & Liver Evaluation">Ultrasound &amp; Liver Evaluation</option>
+                      <option value="Diabetes & HbA1c Check">Diabetes &amp; HbA1c Check</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <div>
+                    <label for="preferred-date" class="block text-sm font-semibold text-slate-800 dark:text-slate-200 mb-1.5" data-i18n="form_date">
+                      Preferred Date
+                    </label>
+                    <input
+                      type="date"
+                      id="preferred-date"
+                      name="preferredDate"
+                      required
+                      class="w-full px-3.5 py-2.5 text-sm font-mono rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-600"
+                    />
+                    <p id="sunday-warning" class="hidden text-xs text-red-600 dark:text-red-400 mt-1.5">
+                      Clinic is closed on Sunday. Please choose Monday–Saturday.
+                    </p>
+                  </div>
+
+                  <div>
+                    <label for="time-slot" class="block text-sm font-semibold text-slate-800 dark:text-slate-200 mb-1.5" data-i18n="form_slot">
+                      Preferred Time Slot
+                    </label>
+                    <select
+                      id="time-slot"
+                      name="timeSlot"
+                      class="w-full px-3.5 py-2.5 text-sm rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-600"
+                    >
+                      <option value="Morning (9:00 AM – 12:00 PM)">Morning (9:00 AM – 12:00 PM)</option>
+                      <option value="Afternoon (12:00 PM – 3:00 PM)">Afternoon (12:00 PM – 3:00 PM)</option>
+                      <option value="Friday Slot (3:00 PM – 5:00 PM)">Friday Slot (3:00 PM – 5:00 PM)</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div>
+                  <label for="patient-notes" class="block text-sm font-semibold text-slate-800 dark:text-slate-200 mb-1.5" data-i18n="form_notes">
+                    Symptoms or Reports Note (Optional)
+                  </label>
+                  <textarea
+                    id="patient-notes"
+                    name="patientNotes"
+                    rows="2"
+                    placeholder="e.g. Bringing LFTs & abdominal ultrasound from last week"
+                    class="w-full px-3.5 py-2.5 text-sm rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-600"
+                  ></textarea>
+                </div>
+
+                <p id="form-error-msg" class="hidden text-sm font-medium text-red-600 dark:text-red-400" role="alert"></p>
+
+                <div class="pt-1 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                  <p class="text-xs text-slate-500 dark:text-slate-400" data-i18n="form_privacy_hint">
+                    Your details are sent directly to LifeCare Clinic reception via WhatsApp.
+                  </p>
+                  <button
+                    type="submit"
+                    class="inline-flex items-center justify-center px-6 py-3 text-sm font-semibold text-white bg-blue-700 hover:bg-blue-800 dark:bg-blue-600 dark:hover:bg-blue-500 rounded-lg transition-colors whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500"
+                    data-i18n="form_submit"
+                  >
+                    Generate Token &amp; Book on WhatsApp
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           8. AUTHENTIC GOOGLE REVIEWS & PATIENT TESTIMONIALS
+           =================================================================== -->
+      <section id="reviews" class="py-16 lg:py-20 bg-white dark:bg-slate-950">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-10">
+            <div class="max-w-2xl">
+              <p class="text-sm font-semibold text-teal-700 dark:text-teal-400 mb-2" data-i18n="rev_eyebrow">
+                05. Verified Patient Feedback
+              </p>
+              <h2 class="font-display text-2xl sm:text-4xl font-bold tracking-tight text-slate-900 dark:text-white headline-balance" data-i18n="rev_title">
+                Trusted by families across Burewala and Vehari.
+              </h2>
+            </div>
+
+            <a
+              href="https://maps.app.goo.gl/oFpaDuf7QgQVvLiX8"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 px-4 py-2.5 text-sm font-semibold text-slate-800 dark:text-slate-100 bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-blue-500 rounded-lg transition-colors whitespace-nowrap shrink-0"
+              data-i18n="rev_google_link"
+            >
+              Read 27 Google Reviews &rarr;
+            </a>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <!-- Review 1 (Authentic Google Review) -->
+            <article class="p-6 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center gap-1 text-amber-500 mb-4" aria-label="5 out of 5 stars">
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                </div>
+                <p class="text-base text-slate-800 dark:text-slate-200 leading-relaxed mb-6">
+                  “Expert opinion at our home town is a blessing.”
+                </p>
+              </div>
+              <div class="flex items-center gap-3 pt-4 border-t border-slate-200 dark:border-slate-800">
+                <div class="w-10 h-10 rounded-full bg-blue-100 dark:bg-blue-900/60 text-blue-800 dark:text-blue-200 font-display font-bold text-xs flex items-center justify-center shrink-0">
+                  MZ
+                </div>
+                <div>
+                  <p class="text-sm font-bold text-slate-900 dark:text-white">Munazza Zaka Ullah</p>
+                  <p class="text-xs text-slate-500 dark:text-slate-400">Verified Google Review · Burewala</p>
+                </div>
+              </div>
+            </article>
+
+            <!-- Review 2 (Authentic Google Review) -->
+            <article class="p-6 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center gap-1 text-amber-500 mb-4" aria-label="5 out of 5 stars">
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                </div>
+                <p class="text-base text-slate-800 dark:text-slate-200 leading-relaxed mb-6">
+                  “Satisfactory service.”
+                </p>
+              </div>
+              <div class="flex items-center gap-3 pt-4 border-t border-slate-200 dark:border-slate-800">
+                <div class="w-10 h-10 rounded-full bg-teal-100 dark:bg-teal-900/60 text-teal-800 dark:text-teal-200 font-display font-bold text-xs flex items-center justify-center shrink-0">
+                  AR
+                </div>
+                <div>
+                  <p class="text-sm font-bold text-slate-900 dark:text-white">Abdul Razzaq</p>
+                  <p class="text-xs text-slate-500 dark:text-slate-400">Verified Google Review · Burewala</p>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 3: Google Maps Profile Summary (27 Google Reviews) -->
+            <article class="p-6 rounded-xl border border-blue-200 dark:border-blue-900 bg-blue-50/50 dark:bg-blue-950/30 flex flex-col justify-between">
+              <div>
+                <p class="text-xs font-semibold text-blue-700 dark:text-blue-400 mb-2" data-i18n="rev_summary_kicker">
+                  Google Maps Patient Summary
+                </p>
+                <p class="font-display text-2xl font-bold text-slate-900 dark:text-white tabular-nums mb-2">
+                  27 Google Reviews
+                </p>
+                <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-6" data-i18n="rev_summary_desc">
+                  Patients across Burewala, Vehari, Mailsi, and Chichawatni commend the calm waiting room, organized token system, and clear explanations for diabetes and liver care.
+                </p>
+              </div>
+              <a
+                href="https://maps.app.goo.gl/oFpaDuf7QgQVvLiX8"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-center w-full py-2.5 px-4 text-xs sm:text-sm font-semibold text-blue-700 dark:text-blue-300 bg-white dark:bg-slate-900 border border-blue-200 dark:border-blue-800 hover:bg-blue-700 hover:text-white rounded-lg transition-colors whitespace-nowrap"
+                data-i18n="rev_open_maps"
+              >
+                Open Listing on Google Maps
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           9. PATIENT GUIDE & HELPFUL FAQS ACCORDION
+           =================================================================== -->
+      <section id="faq" class="py-16 lg:py-20 bg-slate-50 dark:bg-slate-900/50 border-y border-slate-200 dark:border-slate-800">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="mb-10">
+            <p class="text-sm font-semibold text-blue-700 dark:text-blue-400 mb-2" data-i18n="faq_eyebrow">
+              06. Patient Guide &amp; Frequently Asked Questions
+            </p>
+            <h2 class="font-display text-2xl sm:text-4xl font-bold tracking-tight text-slate-900 dark:text-white headline-balance" data-i18n="faq_title">
+              Answers before you visit LifeCare Clinic Burewala.
+            </h2>
+          </div>
+
+          <div class="space-y-3" id="faq-list">
+            <!-- FAQ 1 -->
+            <div class="faq-item rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900" data-open="true">
+              <button
+                type="button"
+                onclick="toggleFaq(this)"
+                aria-expanded="true"
+                class="w-full px-6 py-4 text-start flex items-center justify-between gap-4 font-display font-semibold text-slate-900 dark:text-white hover:text-blue-700 dark:hover:text-blue-400 transition-colors"
+              >
+                <span data-i18n="faq1_q">Who will examine me at LifeCare Clinic Burewala?</span>
+                <svg class="w-5 h-5 shrink-0 transition-transform duration-200 rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
+                </svg>
+              </button>
+              <div class="faq-content">
+                <div class="faq-inner">
+                  <p class="px-6 pb-5 text-sm text-slate-600 dark:text-slate-300 leading-relaxed" data-i18n="faq1_a">
+                    You will be seen by Dr. Saeed Aslam (MBBS, FCPS), Consultant Physician specializing in liver diseases, diabetes (sugar), hypertension, and general internal medicine.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- FAQ 2 -->
+            <div class="faq-item rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900" data-open="false">
+              <button
+                type="button"
+                onclick="toggleFaq(this)"
+                aria-expanded="false"
+                class="w-full px-6 py-4 text-start flex items-center justify-between gap-4 font-display font-semibold text-slate-900 dark:text-white hover:text-blue-700 dark:hover:text-blue-400 transition-colors"
+              >
+                <span data-i18n="faq2_q">What are the clinic OPD timings, and is it open on Sunday?</span>
+                <svg class="w-5 h-5 shrink-0 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
+                </svg>
+              </button>
+              <div class="faq-content">
+                <div class="faq-inner">
+                  <p class="px-6 pb-5 text-sm text-slate-600 dark:text-slate-300 leading-relaxed" data-i18n="faq2_a">
+                    OPD hours are Monday to Thursday &amp; Saturday from 9:00 AM to 3:00 PM, and Friday from 3:00 PM to 5:00 PM. The clinic is closed on Sundays. In a life-threatening emergency after hours, please proceed immediately to your nearest hospital emergency room.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- FAQ 3 -->
+            <div class="faq-item rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900" data-open="false">
+              <button
+                type="button"
+                onclick="toggleFaq(this)"
+                aria-expanded="false"
+                class="w-full px-6 py-4 text-start flex items-center justify-between gap-4 font-display font-semibold text-slate-900 dark:text-white hover:text-blue-700 dark:hover:text-blue-400 transition-colors"
+              >
+                <span data-i18n="faq3_q">How do I book an OPD token via WhatsApp or digital wallet?</span>
+                <svg class="w-5 h-5 shrink-0 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
+                </svg>
+              </button>
+              <div class="faq-content">
+                <div class="faq-inner">
+                  <p class="px-6 pb-5 text-sm text-slate-600 dark:text-slate-300 leading-relaxed" data-i18n="faq3_a">
+                    Use the WhatsApp OPD booking form above or message 0322 1111666 directly. Your selected slot is held for 15 minutes while you confirm via JazzCash, Easypaisa, or Bank Transfer (Rs. 1,500 full priority or Rs. 750 half advance).
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- FAQ 4 -->
+            <div class="faq-item rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900" data-open="false">
+              <button
+                type="button"
+                onclick="toggleFaq(this)"
+                aria-expanded="false"
+                class="w-full px-6 py-4 text-start flex items-center justify-between gap-4 font-display font-semibold text-slate-900 dark:text-white hover:text-blue-700 dark:hover:text-blue-400 transition-colors"
+              >
+                <span data-i18n="faq4_q">Can I bring existing lab reports and ultrasounds for review?</span>
+                <svg class="w-5 h-5 shrink-0 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
+                </svg>
+              </button>
+              <div class="faq-content">
+                <div class="faq-inner">
+                  <p class="px-6 pb-5 text-sm text-slate-600 dark:text-slate-300 leading-relaxed" data-i18n="faq4_a">
+                    Yes. Please bring your recent LFTs, HbA1c, CBC, hepatitis screening, abdominal ultrasound reports, and current medicine strips so Dr. Saeed Aslam can review everything together without ordering duplicate tests.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           10. VISIT OUR HOSPITAL & INTERACTIVE GOOGLE MAPS LOCATION
+           =================================================================== -->
+      <section id="location" class="py-16 lg:py-20 bg-white dark:bg-slate-950">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="max-w-3xl mb-10">
+            <p class="text-sm font-semibold text-teal-700 dark:text-teal-400 mb-2" data-i18n="loc_eyebrow">
+              07. Visit Our Clinic
+            </p>
+            <h2 class="font-display text-2xl sm:text-4xl font-bold tracking-tight text-slate-900 dark:text-white headline-balance mb-3" data-i18n="loc_title">
+              Easy to reach in A-One City Housing Society, Burewala.
+            </h2>
+            <p class="text-slate-600 dark:text-slate-400 text-base" data-i18n="loc_subtitle">
+              House No. 8, Block A, A-One City Housing Society, Burewala, District Vehari, Punjab, Pakistan.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+            <!-- Interactive Google Map Iframe (Exact Coordinates: 30.1748577, 72.6799617) -->
+            <div class="lg:col-span-7 min-h-[360px] lg:min-h-[440px] rounded-xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-slate-100 dark:bg-slate-900">
+              <iframe
+                title="LifeCare Clinic Burewala on Google Maps"
+                src="https://maps.google.com/maps?q=30.1748577,72.6799617+(LIFECARE+CLINIC+BUREWALA)&z=16&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen
+                class="w-full h-full min-h-[360px] border-0"
+              ></iframe>
+            </div>
+
+            <!-- Clinic Address, Hours & Contact Card -->
+            <div class="lg:col-span-5 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900 p-6 sm:p-8 flex flex-col justify-between">
+              <div>
+                <h3 class="font-display text-xl font-bold text-slate-900 dark:text-white mb-1" data-i18n="loc_card_title">
+                  LifeCare Clinic Burewala
+                </h3>
+                <p class="text-sm text-slate-600 dark:text-slate-300 mb-6">
+                  House No. 8, Block A, A-One City Housing Society, Burewala, Punjab, Pakistan
+                </p>
+
+                <!-- Exact Opening Hours Table -->
+                <div class="mb-6">
+                  <p class="text-xs font-semibold text-slate-500 dark:text-slate-400 mb-2.5" data-i18n="loc_hours_heading">
+                    Exact OPD Hours
+                  </p>
+                  <dl class="space-y-1.5 text-sm tabular-nums" id="hours-list">
+                    <div class="flex justify-between py-1 border-b border-slate-200/70 dark:border-slate-800" data-day="1">
+                      <dt class="text-slate-600 dark:text-slate-300">Monday</dt>
+                      <dd class="font-mono font-medium text-slate-900 dark:text-white">9:00 AM – 3:00 PM</dd>
+                    </div>
+                    <div class="flex justify-between py-1 border-b border-slate-200/70 dark:border-slate-800" data-day="2">
+                      <dt class="text-slate-600 dark:text-slate-300">Tuesday</dt>
+                      <dd class="font-mono font-medium text-slate-900 dark:text-white">9:00 AM – 3:00 PM</dd>
+                    </div>
+                    <div class="flex justify-between py-1 border-b border-slate-200/70 dark:border-slate-800" data-day="3">
+                      <dt class="text-slate-600 dark:text-slate-300">Wednesday</dt>
+                      <dd class="font-mono font-medium text-slate-900 dark:text-white">9:00 AM – 3:00 PM</dd>
+                    </div>
+                    <div class="flex justify-between py-1 border-b border-slate-200/70 dark:border-slate-800" data-day="4">
+                      <dt class="text-slate-600 dark:text-slate-300">Thursday</dt>
+                      <dd class="font-mono font-medium text-slate-900 dark:text-white">9:00 AM – 3:00 PM</dd>
+                    </div>
+                    <div class="flex justify-between py-1 border-b border-slate-200/70 dark:border-slate-800" data-day="5">
+                      <dt class="text-slate-600 dark:text-slate-300">Friday</dt>
+                      <dd class="font-mono font-medium text-slate-900 dark:text-white">3:00 PM – 5:00 PM</dd>
+                    </div>
+                    <div class="flex justify-between py-1 border-b border-slate-200/70 dark:border-slate-800" data-day="6">
+                      <dt class="text-slate-600 dark:text-slate-300">Saturday</dt>
+                      <dd class="font-mono font-medium text-slate-900 dark:text-white">9:00 AM – 3:00 PM</dd>
+                    </div>
+                    <div class="flex justify-between py-1" data-day="0">
+                      <dt class="text-slate-600 dark:text-slate-300">Sunday</dt>
+                      <dd class="font-mono font-medium text-red-600 dark:text-red-400">Closed</dd>
+                    </div>
+                  </dl>
+                </div>
+
+                <!-- Direct Phone & WhatsApp Links -->
+                <div class="grid grid-cols-2 gap-3 mb-5">
+                  <a
+                    href="tel:+923221111666"
+                    class="inline-flex items-center justify-center px-3 py-2.5 text-xs sm:text-sm font-semibold text-slate-800 dark:text-slate-100 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-blue-500 rounded-lg transition-colors whitespace-nowrap"
+                  >
+                    Call 0322 1111666
+                  </a>
+                  <a
+                    href="https://wa.me/923221111666?text=Assalam-o-Alaikum%2C%20I%20need%20help%20with%20an%20OPD%20appointment%20at%20LifeCare%20Clinic%20Burewala."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center justify-center px-3 py-2.5 text-xs sm:text-sm font-semibold text-white bg-teal-700 hover:bg-teal-800 rounded-lg transition-colors whitespace-nowrap"
+                    data-i18n="loc_wa_btn"
+                  >
+                    WhatsApp Desk
+                  </a>
+                </div>
+              </div>
+
+              <!-- Prominent Google Maps Directions Button -->
+              <a
+                href="https://maps.app.goo.gl/oFpaDuf7QgQVvLiX8"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 text-sm font-semibold text-white bg-blue-700 hover:bg-blue-800 dark:bg-blue-600 dark:hover:bg-blue-500 rounded-lg transition-colors whitespace-nowrap"
+                data-i18n="loc_directions_btn"
+              >
+                <svg class="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
+                </svg>
+                Get Directions on Google Maps
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===================================================================
+         11. QUIET CLINICAL FOOTER
+         =================================================================== -->
+    <footer class="bg-slate-900 text-slate-300 border-t border-slate-800">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8 pb-10 border-b border-slate-800">
+          <div class="md:col-span-5">
+            <p class="font-display text-lg font-bold text-white mb-2">LifeCare Clinic Burewala</p>
+            <p class="text-sm text-slate-400 leading-relaxed max-w-md mb-4" data-i18n="footer_desc">
+              Specialist outpatient care for liver diseases, diabetes (sugar), and general internal medicine by Dr. Saeed Aslam (MBBS, FCPS) at House No. 8, Block A, City Housing, Burewala.
+            </p>
+            <p class="text-xs text-red-400 font-medium" data-i18n="footer_emergency">
+              In a life-threatening emergency, go to your nearest hospital emergency room immediately.
+            </p>
+          </div>
+
+          <div class="md:col-span-3">
+            <p class="text-xs font-semibold text-slate-400 mb-3" data-i18n="footer_depts">Departments</p>
+            <ul class="space-y-2 text-sm">
+              <li><a href="#departments" onclick="selectDepartmentAndBook('Liver Care & Hepatology')" class="hover:text-white transition-colors">Liver Care &amp; Hepatology</a></li>
+              <li><a href="#departments" onclick="selectDepartmentAndBook('Diabetes & Sugar Clinic')" class="hover:text-white transition-colors">Diabetes &amp; Sugar Clinic</a></li>
+              <li><a href="#departments" onclick="selectDepartmentAndBook('General Medicine & Internal Care')" class="hover:text-white transition-colors">General Medicine</a></li>
+              <li><a href="#departments" onclick="selectDepartmentAndBook('Reports & Diagnostic Review')" class="hover:text-white transition-colors">Reports &amp; Lab Review</a></li>
+            </ul>
+          </div>
+
+          <div class="md:col-span-4">
+            <p class="text-xs font-semibold text-slate-400 mb-3" data-i18n="footer_contact">Contact &amp; Helpline</p>
+            <ul class="space-y-2 text-sm tabular-nums">
+              <li>
+                <a href="tel:+923221111666" class="hover:text-white font-mono transition-colors">+92 322 1111666</a>
+                <span class="text-slate-500 mx-1">/</span>
+                <a href="tel:+923221111777" class="hover:text-white font-mono transition-colors">0322 1111777</a>
+              </li>
+              <li><a href="mailto:contact@lifecareclinic.site" class="hover:text-white transition-colors">contact@lifecareclinic.site</a></li>
+              <li class="text-slate-400">House No. 8, Block A, City Housing, Burewala</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+          <p>&copy; 2026 LifeCare Clinic Burewala. All rights reserved.</p>
+          <div class="flex items-center gap-5">
+            <button type="button" onclick="openPrivacyModal()" class="hover:text-white underline underline-offset-2 transition-colors" data-i18n="privacy_btn">
+              Privacy Policy
+            </button>
+            <a href="https://maps.app.goo.gl/oFpaDuf7QgQVvLiX8" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">
+              Google Maps Listing
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ===================================================================
+         PRIVACY POLICY MODAL
+         =================================================================== -->
+    <div
+      id="privacy-modal"
+      class="hidden fixed inset-0 z-50 bg-slate-950/70 backdrop-blur-sm flex items-center justify-center p-4"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="privacy-modal-title"
+      onclick="if (event.target === this) closePrivacyModal()"
+    >
+      <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl max-w-lg w-full p-6 sm:p-7 shadow-xl">
+        <div class="flex items-center justify-between gap-4 pb-4 border-b border-slate-200 dark:border-slate-800">
+          <h3 id="privacy-modal-title" class="font-display text-lg font-bold text-slate-900 dark:text-white">
+            Patient Privacy &amp; Appointment Policy
+          </h3>
+          <button
+            type="button"
+            onclick="closePrivacyModal()"
+            aria-label="Close privacy policy"
+            class="w-8 h-8 rounded-lg flex items-center justify-center text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800"
+          >
+            &times;
+          </button>
+        </div>
+        <div class="py-4 space-y-3 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+          <p>
+            LifeCare Clinic Burewala respects patient confidentiality. Details entered into the WhatsApp OPD Appointment form remain in your browser and are formatted solely for your direct WhatsApp message to our reception desk (<span class="font-mono">0322 1111666</span>).
+          </p>
+          <p>
+            Payment verification screenshots (JazzCash, Easypaisa, or Bank Transfer) shared with authorized clinic staff are used exclusively to issue and verify your consultation token and are never shared with third parties.
+          </p>
+          <p>
+            This website provides outpatient clinic information and appointment scheduling. It does not replace in-person medical examination or emergency hospital services.
+          </p>
+        </div>
+        <div class="pt-3 flex justify-end">
+          <button
+            type="button"
+            onclick="closePrivacyModal()"
+            class="px-4 py-2 text-sm font-semibold text-white bg-blue-700 hover:bg-blue-800 rounded-lg transition-colors"
+          >
+            Close
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================================================================
+         VANILLA JAVASCRIPT: THEME, BILINGUAL EN/URDU, OPD BOOKING & FAQ
+         =================================================================== -->
+    <script>
+      (function () {
+        // 1. Bilingual Translation Dictionary (English & Urdu)
+        var translations = {
+          en: {
+            top_helpline_label: 'OPD & Urgent Helpline:',
+            top_hours: 'Mon–Thu & Sat: 9:00 AM – 3:00 PM · Fri: 3:00 PM – 5:00 PM',
+            top_whatsapp: 'WhatsApp OPD Desk',
+            brand_name: 'LifeCare Clinic',
+            nav_departments: 'Departments',
+            nav_specialist: 'Specialist',
+            nav_diagnostics: 'Diagnostics',
+            nav_reviews: 'Reviews',
+            nav_location: 'Location',
+            nav_book_opd: 'Book OPD',
+            hero_location_line: 'House No. 8, Block A, City Housing · Burewala, Vehari',
+            hero_reviews_line: '27 Google Reviews',
+            hero_headline: 'Your liver. Your sugar. Clear medical care in Burewala.',
+            hero_subheadline:
+              'Unhurried outpatient consultations led by Dr. Saeed Aslam (MBBS, FCPS). Every LFT, ultrasound, and HbA1c report is explained in plain words, with confirmed OPD tokens so your family never waits in crowds.',
+            hero_cta_primary: 'Book WhatsApp OPD',
+            hero_cta_secondary: 'Explore Departments',
+            hero_card_kicker: 'Liver, Diabetes & General Physician Clinic',
+            hero_card_title: 'Dr. Saeed Aslam · MBBS, FCPS · City Housing, Burewala',
+            kpi_fee_label: 'Consultation Fee',
+            kpi_fee_sub: 'Follow-up visits Rs. 1,000',
+            kpi_hours_label: 'OPD Timings (Mon–Sat)',
+            kpi_hours_sub: 'Fri 3:00 PM – 5:00 PM · Sun Closed',
+            kpi_phone_label: 'Direct Helpline & WhatsApp',
+            kpi_loc_label: 'Clinic Address',
+            kpi_loc_val: 'House 8, Block A, City Housing',
+            kpi_loc_sub: 'Burewala, District Vehari',
+            dept_eyebrow: '01. Medical Departments & Outpatient Clinics',
+            dept_title: 'Focused specialist care for liver, sugar, and family health under one roof.',
+            dept_subtitle: 'Select the department that matches your symptoms or reports to pre-fill your WhatsApp OPD appointment directly.',
+            dept1_title: 'Liver Care & Hepatology',
+            dept2_title: 'Diabetes & Sugar Clinic',
+            dept3_title: 'General Medicine & Internal Care',
+            dept4_title: 'Fever, Infection & Acute Care',
+            dept5_title: 'Blood Pressure & Cardiac Risk',
+            dept6_title: 'Chronic Disease Management',
+            dept7_title: 'Preventive Health Check-ups',
+            dept8_title: 'Reports & Diagnostic Review',
+            book_dept_btn: 'Book OPD in This Department',
+            doc_eyebrow: '02. Lead Consultant Physician',
+            doc_creds: 'MBBS, FCPS · Consultant Physician, Liver & Diabetes Specialist',
+            fees_eyebrow: 'Transparent Clinic Fees · No Hidden Charges',
+            fees_title: 'OPD Consultation & Token Options',
+            diag_eyebrow: '03. Diagnostics, Lab Coordination & Clinic Facilities',
+            diag_title: 'Evidence-based diagnostics and a calm, organized outpatient setting.',
+            book_eyebrow: '04. WhatsApp OPD Appointment Desk',
+            book_title: 'Book your OPD token in under a minute.',
+            form_name: 'Patient Full Name',
+            form_phone: 'Phone / WhatsApp Number',
+            form_dept: 'Select Department',
+            form_visit_type: 'Visit Type',
+            form_date: 'Preferred Date',
+            form_slot: 'Preferred Time Slot',
+            form_notes: 'Symptoms or Reports Note (Optional)',
+            form_submit: 'Generate Token & Book on WhatsApp',
+            rev_eyebrow: '05. Verified Patient Feedback',
+            rev_title: 'Trusted by families across Burewala and Vehari.',
+            rev_google_link: 'Read 27 Google Reviews →',
+            faq_eyebrow: '06. Patient Guide & Frequently Asked Questions',
+            faq_title: 'Answers before you visit LifeCare Clinic Burewala.',
+            loc_eyebrow: '07. Visit Our Clinic',
+            loc_title: 'Easy to reach in A-One City Housing Society, Burewala.',
+            loc_wa_btn: 'WhatsApp Desk',
+            loc_directions_btn: 'Get Directions on Google Maps',
+            privacy_btn: 'Privacy Policy',
+          },
+          ur: {
+            top_helpline_label: 'او پی ڈی اور ہیلپ لائن:',
+            top_hours: 'پیر تا جمعرات اور ہفتہ: صبح 9 تا 3 بجے · جمعہ: 3 تا 5 بجے',
+            top_whatsapp: 'واٹس ایپ او پی ڈی ڈیسک',
+            brand_name: 'لائف کیئر کلینک',
+            nav_departments: 'شعبہ جات',
+            nav_specialist: 'ماہر معالج',
+            nav_diagnostics: 'تشخیص و لیب',
+            nav_reviews: 'مریضوں کی رائے',
+            nav_location: 'لوکیشن',
+            nav_book_opd: 'او پی ڈی بک کریں',
+            hero_location_line: 'مکان نمبر 8، بلاک اے، سٹی ہاؤسنگ · بورے والا، وہاڑی',
+            hero_reviews_line: '27 گوگل ریویوز',
+            hero_headline: 'آپ کا جگر، آپ کی شوگر — بورے والا میں ماہرانہ اور واضح طبی علاج',
+            hero_subheadline:
+              'ڈاکٹر سعید اسلم (MBBS, FCPS) کے ساتھ تفصیلی معائنہ۔ جگر کے ٹیسٹ، الٹراساؤنڈ اور شوگر کی رپورٹس کی آسان الفاظ میں وضاحت اور کنفرم ٹوکن تاکہ آپ کو قطار میں انتظار نہ کرنا پڑے۔',
+            hero_cta_primary: 'واٹس ایپ او پی ڈی بک کریں',
+            hero_cta_secondary: 'شعبہ جات دیکھیں',
+            hero_card_kicker: 'جگر، شوگر اور جنرل میڈیسن کلینک',
+            hero_card_title: 'ڈاکٹر سعید اسلم · MBBS, FCPS · سٹی ہاؤسنگ، بورے والا',
+            kpi_fee_label: 'مشورہ فیس',
+            kpi_fee_sub: 'فالو اپ وزٹ 1,000 روپے',
+            kpi_hours_label: 'او پی ڈی اوقات (پیر تا ہفتہ)',
+            kpi_hours_sub: 'جمعہ 3 تا 5 بجے · اتوار بند',
+            kpi_phone_label: 'براہ راست ہیلپ لائن اور واٹس ایپ',
+            kpi_loc_label: 'کلینک کا پتہ',
+            kpi_loc_val: 'مکان 8، بلاک اے، سٹی ہاؤسنگ',
+            kpi_loc_sub: 'بورے والا، ضلع وہاڑی',
+            dept_eyebrow: '01. طبی شعبہ جات اور آؤٹ پیشنٹ کلینکس',
+            dept_title: 'جگر، شوگر اور خاندانی صحت کے لیے ایک ہی چھت تلے ماہرانہ علاج',
+            dept_subtitle: 'واٹس ایپ پر فوری او پی ڈی اپائنٹمنٹ بک کرنے کے لیے اپنا متعلقہ شعبہ منتخب کریں۔',
+            dept1_title: 'جگر اور ہیپاٹولوجی کیئر',
+            dept2_title: 'ذیابیطس اور شوگر کلینک',
+            dept3_title: 'جنرل میڈیسن اور فیملی کیئر',
+            dept4_title: 'بخار، انفیکشن اور فوری طبی معائنہ',
+            dept5_title: 'بلڈ پریشر اور امراضِ قلب کی احتیاط',
+            dept6_title: 'دائمی امراض کی مستقل نگرانی',
+            dept7_title: 'حفاظتی طبی معائنہ (چیک اپ)',
+            dept8_title: 'لیب رپورٹس اور تشخیصی جائزہ',
+            book_dept_btn: 'اس شعبے میں او پی ڈی بک کریں',
+            doc_eyebrow: '02. سربراہ ماہر معالج',
+            doc_creds: 'MBBS, FCPS · کنسلٹنٹ فزیشن، ماہر امراضِ جگر و شوگر',
+            fees_eyebrow: 'شفاف کلینک فیس · کوئی خفیہ چارجز نہیں',
+            fees_title: 'او پی ڈی مشورہ اور ٹوکن کی تفصیلات',
+            diag_eyebrow: '03. لیبارٹری رپورٹس اور کلینک سہولیات',
+            diag_title: 'مستند تشخیص اور پرسکون کلینک کا ماحول',
+            book_eyebrow: '04. واٹس ایپ او پی ڈی اپائنٹمنٹ ڈیسک',
+            book_title: 'ایک منٹ سے کم وقت میں اپنا او پی ڈی ٹوکن بک کریں',
+            form_name: 'مریض کا مکمل نام',
+            form_phone: 'فون / واٹس ایپ نمبر',
+            form_dept: 'شعبہ منتخب کریں',
+            form_visit_type: 'وزٹ کی قسم',
+            form_date: 'مطلوبہ تاریخ',
+            form_slot: 'مطلوبہ وقت',
+            form_notes: 'علامات یا رپورٹس کی تفصیل (اختیاری)',
+            form_submit: 'ٹوکن حاصل کریں اور واٹس ایپ پر بک کریں',
+            rev_eyebrow: '05. مریضوں کے تصدیق شدہ تاثرات',
+            rev_title: 'بورے والا اور وہاڑی کے خاندانوں کا قابلِ اعتماد کلینک',
+            rev_google_link: '27 گوگل ریویوز پڑھیں ←',
+            faq_eyebrow: '06. مریضوں کے لیے رہنمائی اور عام سوالات',
+            faq_title: 'لائف کیئر کلینک تشریف لانے سے پہلے ضروری معلومات',
+            loc_eyebrow: '07. کلینک کا مقام',
+            loc_title: 'اے ون سٹی ہاؤسنگ سوسائٹی، بورے والا میں آسان رسائی',
+            loc_wa_btn: 'واٹس ایپ ڈیسک',
+            loc_directions_btn: 'گوگل میپس پر راستہ دیکھیں',
+            privacy_btn: 'پرائیویسی پالیسی',
+          },
+        };
+
+        var currentLang = document.documentElement.lang === 'ur' ? 'ur' : 'en';
+        var lastWhatsAppSummary = '';
+
+        function applyLanguage(lang) {
+          currentLang = lang;
+          document.documentElement.lang = lang;
+          document.documentElement.dir = lang === 'ur' ? 'rtl' : 'ltr';
+          try {
+            localStorage.setItem('lifecare-lang', lang);
+          } catch (e) {}
+
+          var dict = translations[lang];
+          var elements = document.querySelectorAll('[data-i18n]');
+          for (var i = 0; i < elements.length; i++) {
+            var key = elements[i].getAttribute('data-i18n');
+            if (dict[key]) {
+              elements[i].textContent = dict[key];
+            }
+          }
+
+          var enBtn = document.getElementById('lang-en-btn');
+          var urBtn = document.getElementById('lang-ur-btn');
+          if (enBtn && urBtn) {
+            if (lang === 'ur') {
+              urBtn.className = 'px-2.5 py-1 text-xs font-semibold rounded transition-colors whitespace-nowrap bg-white text-slate-900';
+              enBtn.className = 'px-2.5 py-1 text-xs font-semibold rounded transition-colors whitespace-nowrap text-slate-300 hover:text-white';
+            } else {
+              enBtn.className = 'px-2.5 py-1 text-xs font-semibold rounded transition-colors whitespace-nowrap bg-white text-slate-900';
+              urBtn.className = 'px-2.5 py-1 text-xs font-semibold rounded transition-colors whitespace-nowrap text-slate-300 hover:text-white';
+            }
+          }
+          updateThemeUI();
+        }
+
+        window.setLanguage = applyLanguage;
+
+        // 2. Dark / Light Theme Toggle
+        function updateThemeUI() {
+          var isDark = document.documentElement.classList.contains('dark');
+          var sun = document.getElementById('theme-icon-sun');
+          var moon = document.getElementById('theme-icon-moon');
+          var label = document.getElementById('theme-label');
+          if (sun && moon && label) {
+            if (isDark) {
+              sun.classList.remove('hidden');
+              moon.classList.add('hidden');
+              label.textContent = currentLang === 'ur' ? 'روشن' : 'Light';
+            } else {
+              sun.classList.add('hidden');
+              moon.classList.remove('hidden');
+              label.textContent = currentLang === 'ur' ? 'تاریک' : 'Dark';
+            }
+          }
+        }
+
+        window.toggleTheme = function () {
+          var root = document.documentElement;
+          root.classList.toggle('dark');
+          try {
+            localStorage.setItem('lifecare-theme', root.classList.contains('dark') ? 'dark' : 'light');
+          } catch (e) {}
+          updateThemeUI();
+        };
+
+        // 3. Mobile Navigation Drawer
+        window.toggleMobileMenu = function () {
+          var panel = document.getElementById('mobile-nav-panel');
+          var btn = document.getElementById('mobile-menu-btn');
+          if (!panel || !btn) return;
+          var isHidden = panel.classList.contains('hidden');
+          panel.classList.toggle('hidden');
+          btn.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+        };
+
+        window.closeMobileMenu = function () {
+          var panel = document.getElementById('mobile-nav-panel');
+          var btn = document.getElementById('mobile-menu-btn');
+          if (panel) panel.classList.add('hidden');
+          if (btn) btn.setAttribute('aria-expanded', 'false');
+        };
+
+        // 4. Department Quick-Select & Scroll to OPD Form
+        window.selectDepartmentAndBook = function (deptName) {
+          var select = document.getElementById('department-select');
+          if (select) {
+            for (var i = 0; i < select.options.length; i++) {
+              if (select.options[i].value === deptName) {
+                select.selectedIndex = i;
+                break;
+              }
+            }
+          }
+          var target = document.getElementById('book-opd');
+          if (target) {
+            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+          var nameInput = document.getElementById('patient-name');
+          if (nameInput) {
+            setTimeout(function () {
+              nameInput.focus({ preventScroll: true });
+            }, 350);
+          }
+        };
+
+        // 5. Preferred Date Setup (Default to next open Mon-Sat date + Sunday check)
+        var dateInput = document.getElementById('preferred-date');
+        var sundayWarning = document.getElementById('sunday-warning');
+        var timeSlotSelect = document.getElementById('time-slot');
+
+        function getNextOpenDateStr() {
+          var d = new Date();
+          if (d.getDay() === 0) {
+            d.setDate(d.getDate() + 1);
+          }
+          return d.toISOString().split('T')[0];
+        }
+
+        function checkSelectedDate() {
+          if (!dateInput || !dateInput.value) return true;
+          var parts = dateInput.value.split('-');
+          var chosen = new Date(Number(parts[0]), Number(parts[1]) - 1, Number(parts[2]));
+          var day = chosen.getDay();
+          if (day === 0) {
+            if (sundayWarning) sundayWarning.classList.remove('hidden');
+            return false;
+          }
+          if (sundayWarning) sundayWarning.classList.add('hidden');
+          if (day === 5 && timeSlotSelect) {
+            timeSlotSelect.value = 'Friday Slot (3:00 PM – 5:00 PM)';
+          }
+          return true;
+        }
+
+        if (dateInput) {
+          var todayStr = new Date().toISOString().split('T')[0];
+          dateInput.min = todayStr;
+          dateInput.value = getNextOpenDateStr();
+          dateInput.addEventListener('change', checkSelectedDate);
+          checkSelectedDate();
+        }
+
+        // 6. OPD WhatsApp Form Submission & Token Generation
+        var opdForm = document.getElementById('opd-booking-form');
+        if (opdForm) {
+          opdForm.addEventListener('submit', function (event) {
+            event.preventDefault();
+            var errorEl = document.getElementById('form-error-msg');
+            if (errorEl) {
+              errorEl.classList.add('hidden');
+              errorEl.textContent = '';
+            }
+
+            var name = document.getElementById('patient-name').value.trim();
+            var phone = document.getElementById('patient-phone').value.trim();
+            var dept = document.getElementById('department-select').value;
+            var visitType = document.getElementById('visit-type').value;
+            var dateVal = document.getElementById('preferred-date').value;
+            var timeSlot = document.getElementById('time-slot').value;
+            var notes = document.getElementById('patient-notes').value.trim();
+
+            if (name.length < 2) {
+              errorEl.textContent =
+                currentLang === 'ur' ? 'براہ کرم مریض کا مکمل نام درج کریں۔' : 'Please enter the patient full name.';
+              errorEl.classList.remove('hidden');
+              return;
+            }
+
+            var digits = phone.replace(/[^0-9]/g, '');
+            if (digits.length < 10) {
+              errorEl.textContent =
+                currentLang === 'ur'
+                  ? 'براہ کرم درست پاکستانی فون یا واٹس ایپ نمبر درج کریں۔'
+                  : 'Please enter a valid 10 or 11 digit phone / WhatsApp number (e.g. 0300-1234567).';
+              errorEl.classList.remove('hidden');
+              return;
+            }
+
+            if (!checkSelectedDate()) {
+              errorEl.textContent =
+                currentLang === 'ur'
+                  ? 'اتوار کے روز کلینک بند ہوتا ہے، براہ کرم پیر تا ہفتہ کوئی دن منتخب کریں۔'
+                  : 'LifeCare Clinic is closed on Sundays. Please select a Monday–Saturday date.';
+              errorEl.classList.remove('hidden');
+              return;
+            }
+
+            // Generate deterministic-looking OPD Token ID
+            var tokenNumber = 'LC-' + String(Math.floor(100 + Math.random() * 899));
+
+            document.getElementById('token-code-display').textContent = tokenNumber;
+            document.getElementById('token-time-badge').textContent = dateVal;
+            document.getElementById('conf-patient').textContent = name;
+            document.getElementById('conf-phone').textContent = phone;
+            document.getElementById('conf-dept').textContent = dept;
+            document.getElementById('conf-visit').textContent = visitType;
+            document.getElementById('conf-schedule').textContent = dateVal + ' · ' + timeSlot;
+
+            var messageLines = [
+              'Assalam-o-Alaikum LifeCare Clinic Burewala,',
+              'I would like to book an OPD appointment:',
+              '',
+              'Ref Token: ' + tokenNumber,
+              'Patient Name: ' + name,
+              'Contact Number: ' + phone,
+              'Department: ' + dept,
+              'Visit Type: ' + visitType,
+              'Preferred Date: ' + dateVal,
+              'Time Slot: ' + timeSlot,
+            ];
+            if (notes) {
+              messageLines.push('Notes: ' + notes);
+            }
+            messageLines.push('', 'Location: House No. 8, Block A, City Housing, Burewala');
+
+            lastWhatsAppSummary = messageLines.join('\n');
+            var waUrl = 'https://wa.me/923221111666?text=' + encodeURIComponent(lastWhatsAppSummary);
+
+            var launchLink = document.getElementById('whatsapp-launch-link');
+            if (launchLink) {
+              launchLink.setAttribute('href', waUrl);
+            }
+
+            var confCard = document.getElementById('token-confirmation-card');
+            if (confCard) {
+              confCard.classList.remove('hidden');
+              confCard.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            }
+          });
+        }
+
+        window.copyBookingSummary = function () {
+          if (!lastWhatsAppSummary) return;
+          var btn = document.getElementById('copy-summary-btn');
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(lastWhatsAppSummary).then(function () {
+              if (btn) {
+                btn.textContent = currentLang === 'ur' ? 'کاپی ہو گیا' : 'Copied';
+                setTimeout(function () {
+                  btn.textContent = 'Copy Details';
+                }, 2000);
+              }
+            });
+          }
+        };
+
+        // 7. Accessible FAQ Accordion
+        window.toggleFaq = function (btn) {
+          var item = btn.closest('.faq-item');
+          if (!item) return;
+          var isOpen = item.getAttribute('data-open') === 'true';
+          var nextState = !isOpen;
+          item.setAttribute('data-open', nextState ? 'true' : 'false');
+          btn.setAttribute('aria-expanded', nextState ? 'true' : 'false');
+          var icon = btn.querySelector('svg');
+          if (icon) {
+            if (nextState) {
+              icon.classList.add('rotate-180');
+            } else {
+              icon.classList.remove('rotate-180');
+            }
+          }
+        };
+
+        // 8. Highlight Today's Row in Clinic Schedule
+        var todayIndex = new Date().getDay();
+        var todayRow = document.querySelector('#hours-list [data-day="' + todayIndex + '"]');
+        if (todayRow) {
+          todayRow.classList.add('font-bold', 'text-blue-700', 'dark:text-blue-400');
+        }
+
+        // 9. Privacy Policy Modal Controls
+        window.openPrivacyModal = function () {
+          var modal = document.getElementById('privacy-modal');
+          if (modal) modal.classList.remove('hidden');
+        };
+        window.closePrivacyModal = function () {
+          var modal = document.getElementById('privacy-modal');
+          if (modal) modal.classList.add('hidden');
+        };
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape') {
+            window.closePrivacyModal();
+          }
+        });
+
+        // Initialize persisted language & theme UI on load
+        applyLanguage(currentLang);
+      })();
+    </script>
+  </body>
+</html>

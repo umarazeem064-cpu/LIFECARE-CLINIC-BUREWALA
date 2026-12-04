@@ -1,0 +1,6 @@
+{
+  "name": "LifeCare Clinic Burewala",
+  "description": "Official medical center website for LifeCare Clinic Burewala — Liver, Diabetes & General Medicine consultations by Dr. Saeed Aslam (MBBS, FCPS) at City Housing, Burewala, with direct WhatsApp OPD booking and Google Maps directions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
